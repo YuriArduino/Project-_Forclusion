@@ -1,0 +1,28 @@
+# Arquivos de Ambiente Virtual
+/forclusion/
+/venv/
+.venv/
+
+# Segredos e Configurações de Ambiente
+.env
+*.env
+
+# Arquivos de Cache do Python e de IDEs
+__pycache__/
+*.pyc
+.pytest_cache/
+.vscode/
+.idea/
+
+# Arquivos de Cache da Aplicação
+.forclusion_cache/
+*.json.corrupt
+test_state.json
+
+# Arquivos de Sistema Operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos de dependências locais (se houver)
+/downloads/
+/models/

@@ -1,0 +1,33 @@
+# -- Frameworks Principais --
+streamlit
+langchain
+langchain-google-genai
+langchain-community
+langchain-text-splitters
+langgraph
+google-generativeai
+
+# -- Simulação e Análise de Dados --
+networkx
+numpy
+pandas
+scipy
+scikit-learn
+
+# -- Visualização --
+matplotlib
+plotly
+
+# -- Processamento de Texto e Documentos --
+pymupdf
+spacy
+
+# -- Busca Vetorial e Transformers --
+faiss-cpu
+sentence-transformers
+torch
+
+# -- Utilitários e Configuração --
+python-dotenv
+pynndescent
+umap-learn

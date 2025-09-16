@@ -1,0 +1,16 @@
+setup.py
+core/__init__.py
+core/interpreter.py
+core/layout.py
+core/persona.py
+core/simulation.py
+core/text_processor.py
+forclusion.egg-info/PKG-INFO
+forclusion.egg-info/SOURCES.txt
+forclusion.egg-info/dependency_links.txt
+forclusion.egg-info/top_level.txt
+test/__init__.py
+test/test_all.py
+ui/__init__.py
+ui/components.py
+ui/dashboard.py
